@@ -7,6 +7,12 @@ my_sec_numb = 100.2 # float
 is_true = False # Boolean
 
 name = input("What is your name \n")
-print (f"Your name is {name}") 
+print (f"Your name is {name} \n") 
+
+text = input("How many characters \n")
+chars = len(text)
+print (f"Total characters is {chars} \n") 
+
+
 
 
